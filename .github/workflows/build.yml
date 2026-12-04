@@ -10,7 +10,7 @@ jobs:
   build-node:
     runs-on: ubuntu-latest
     container: node:18
-steps:
+    steps:
       - run: node --version
       - run: npm --version
       - uses: actions/checkout@v4
