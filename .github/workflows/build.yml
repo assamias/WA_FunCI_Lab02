@@ -10,9 +10,9 @@ jobs:
   build-node:
     runs-on: ubuntu-latest
     container: node:18
-    steps:
+steps:
       - run: node --version
-      - run: npm --versionss
+      - run: npm --version
       - uses: actions/checkout@v4
       - run: npm install
         working-directory: ./Exercicio_01
