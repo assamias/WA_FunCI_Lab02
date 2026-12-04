@@ -1,13 +1,22 @@
 name: Simple Local
-on: push
+
+on:
+  push:
+    paths:
+      - 'Exercicio_01/**'
+      - '.github/workflows/build.yml'
+
 jobs:
-   build-node:
-       runs-on: ubuntu-latest
-       container: node:18
-       steps:
-           - run: node --version
-           - run: npm --version
-           - uses: actions/checkout@v4
-           - run: npm install
-           - run: npm install --save moment
-           - run: node app.js
+  build-node:
+    runs-on: ubuntu-latest
+    container: node:18
+    steps:
+      - run: node --version
+      - run: npm --versionss
+      - uses: actions/checkout@v4
+      - run: npm install
+        working-directory: ./Exercicio_01
+      - run: npm install --save moment
+        working-directory: ./Exercicio_01
+      - run: node app.js
+        working-directory: ./Exercicio_01
